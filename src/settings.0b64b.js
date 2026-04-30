@@ -1,1 +1,0 @@
-window._CCSettings={platform:"web-mobile",groupList:["default"],collisionMatrix:[[true]],hasResourcesBundle:true,hasStartSceneBundle:false,remoteBundles:[],subpackages:[],launchScene:"db://assets/start-scene/launch.fire",orientation:"portrait",jsList:[],bundleVers:{internal:"d0832",game:"9dc9f",resources:"6b501",script:"555e8",main:"d660e"}};
